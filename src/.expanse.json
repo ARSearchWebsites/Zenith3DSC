@@ -1,0 +1,254 @@
+{
+  "activeCamera": "a608ddd9-9379-464d-966f-5d8d8674c83c",
+  "objects": {
+    "47699d9e-18a5-4f88-a4f9-b8be92e8f74a": {
+      "components": {},
+      "geometry": null,
+      "id": "47699d9e-18a5-4f88-a4f9-b8be92e8f74a",
+      "light": {
+        "type": "ambient"
+      },
+      "material": null,
+      "name": "Ambient Light",
+      "position": [
+        10,
+        5,
+        5
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "order": 0.12117988431133675
+    },
+    "a608ddd9-9379-464d-966f-5d8d8674c83c": {
+      "camera": {
+        "type": "perspective",
+        "xr": {
+          "desktop": "3D",
+          "xrCameraType": "3dOnly",
+          "headset": "disabled"
+        },
+        "zoom": 20
+      },
+      "components": {
+        "0d889de4-1a7f-44e3-9fe7-e35a9b201038": {
+          "id": "0d889de4-1a7f-44e3-9fe7-e35a9b201038",
+          "name": "orbit-controls",
+          "parameters": {
+            "focusEntity": {
+              "type": "entity",
+              "id": "1b08fadc-5e03-4bd1-ad71-270b44072564"
+            },
+            "invertedZoom": true,
+            "speed": 10,
+            "distanceMax": 100,
+            "maxZoomSpeed": 1000,
+            "maxAngularSpeed": 1000,
+            "distanceMin": 5
+          }
+        }
+      },
+      "geometry": null,
+      "id": "a608ddd9-9379-464d-966f-5d8d8674c83c",
+      "material": null,
+      "name": "Camera",
+      "position": [
+        0.1030002355294316,
+        5.318882649376364,
+        7.16175370552423
+      ],
+      "rotation": [
+        0.2126311049333138,
+        0.6743797018050803,
+        -0.21263109649611553,
+        0.6743797436275879
+      ],
+      "scale": [
+        0.9999998323504042,
+        0.9999999912396687,
+        0.9999998323504042
+      ],
+      "order": 2.1211798843113367
+    },
+    "ac1989e3-3b71-49e2-a05f-e682aeb18c36": {
+      "components": {},
+      "geometry": null,
+      "id": "ac1989e3-3b71-49e2-a05f-e682aeb18c36",
+      "light": {
+        "intensity": 1,
+        "type": "directional"
+      },
+      "material": null,
+      "name": "Directional Light",
+      "position": [
+        20,
+        20,
+        10
+      ],
+      "rotation": [
+        0,
+        0,
+        0,
+        1
+      ],
+      "scale": [
+        1,
+        1,
+        1
+      ],
+      "order": 3.1211798843113367
+    },
+    "a013d12b-c30d-4c50-93ae-bcc523efd023": {
+      "id": "a013d12b-c30d-4c50-93ae-bcc523efd023",
+      "position": [
+        0.8454281197383867,
+        0.7619127520297345,
+        -0.3809563760160121
+      ],
+      "rotation": [
+        0,
+        0.7071067811865475,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        1.100000023841858,
+        0.6000000834465027,
+        1.0000001192092896
+      ],
+      "geometry": {
+        "type": "plane",
+        "width": 1,
+        "height": 1
+      },
+      "material": {
+        "type": "basic",
+        "color": "#ffffff",
+        "textureSrc": "assets/test6.png",
+        "roughness": 0.5,
+        "metalness": 0.5,
+        "opacity": 1,
+        "emissiveIntensity": 0,
+        "roughnessMap": "",
+        "metalnessMap": "",
+        "opacityMap": "",
+        "emissiveMap": "",
+        "emissiveColor": "#ffffff",
+        "side": "double",
+        "blending": "normal",
+        "repeatX": 1,
+        "repeatY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "depthTest": true,
+        "depthWrite": true,
+        "wireframe": false,
+        "forceTransparent": false
+      },
+      "components": {},
+      "name": "Plane",
+      "order": 4.121179884311337,
+      "hidden": true
+    },
+    "1b08fadc-5e03-4bd1-ad71-270b44072564": {
+      "id": "1b08fadc-5e03-4bd1-ad71-270b44072564",
+      "position": [
+        1,
+        -1.4125976661567734,
+        0.046652544888922946
+      ],
+      "rotation": [
+        0,
+        0.7071067811865475,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ],
+      "components": {},
+      "gltfModel": {
+        "src": {
+          "type": "asset",
+          "asset": "assets/pilot_green_sunglasses.glb"
+        },
+        "animationClip": "",
+        "loop": true
+      },
+      "name": "ray-ban_sunglasses.glb",
+      "order": 1.4317698264670051
+    },
+    "c2379f4d-f375-4d11-8d2e-fd28f70f224e": {
+      "id": "c2379f4d-f375-4d11-8d2e-fd28f70f224e",
+      "position": [
+        1.2446312726585957,
+        -0.05244486204166647,
+        0.09788060437409452
+      ],
+      "rotation": [
+        0,
+        0.7071067811865475,
+        0,
+        0.7071067811865476
+      ],
+      "scale": [
+        0.75,
+        0.25,
+        0.25
+      ],
+      "geometry": {
+        "type": "plane",
+        "width": 2,
+        "height": 2
+      },
+      "material": {
+        "type": "basic",
+        "color": "#ffffff",
+        "textureSrc": {
+          "type": "asset",
+          "asset": "assets/NFU.png"
+        },
+        "roughness": 0.5,
+        "metalness": 0.5,
+        "opacity": 1,
+        "emissiveIntensity": 0,
+        "roughnessMap": "",
+        "metalnessMap": "",
+        "opacityMap": "",
+        "emissiveMap": "",
+        "emissiveColor": "#ffffff",
+        "side": "double",
+        "blending": "normal",
+        "repeatX": 1,
+        "repeatY": 1,
+        "offsetX": 0,
+        "offsetY": 0,
+        "depthTest": true,
+        "depthWrite": true,
+        "wireframe": false,
+        "forceTransparent": false
+      },
+      "components": {},
+      "name": "Plane (1)"
+    }
+  },
+  "sky": {
+    "type": "gradient",
+    "style": "linear",
+    "colors": [
+      "#ffffff",
+      "#ffffff"
+    ]
+  },
+  "historyVersion": "mdx4k30y"
+}
